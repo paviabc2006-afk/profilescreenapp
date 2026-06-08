@@ -1,0 +1,14 @@
+name: flutter_profile_screen
+description: Simple Profile Screen UI
+publish_to: 'none'
+version: 1.0.0
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
